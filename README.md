@@ -240,7 +240,11 @@ Les contributions sont les bienvenues !
 
 ## Licence
 
-Distribué sous licence MIT. Voir [LICENSE](LICENSE) pour plus d'informations.
+Distribué sous licence MIT. 
+
+## Auteur
+
+[SAYEH Ahmed](https://sayehahmed.com)
 
 ---
 
