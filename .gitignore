@@ -1,0 +1,49 @@
+# ============================================================
+#  .gitignore — ESP32 Weather Station (PlatformIO)
+# ============================================================
+
+# PlatformIO — build artifacts
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# PlatformIO — cache et logs
+.pio/build/
+.pio/libdeps/
+
+# Fichier de configuration avec secrets (NE JAMAIS committer)
+include/config.h
+.env
+.env.local
+
+# VS Code
+.vscode/
+!.vscode/extensions.json
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# Logs
+*.log
+logs/
+
+# Node (si outils JS pour le dashboard)
+node_modules/
+npm-debug.log*
+
+# Archives
+*.zip
+*.tar.gz

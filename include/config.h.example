@@ -1,0 +1,40 @@
+#pragma once
+// ============================================================
+//  ESP32 Weather Station — Configuration
+//  1. Copier ce fichier : cp include/config.h.example include/config.h
+//  2. Remplir toutes les valeurs ci-dessous
+//  3. config.h est dans .gitignore — vos secrets ne seront pas commités
+// ============================================================
+
+// --- WiFi ---
+#define WIFI_SSID      "MonReseauWiFi"
+#define WIFI_PASSWORD  "MonMotDePasse"
+
+// --- OpenWeatherMap ---
+#define OWM_API_KEY    "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+#define OWM_CITY       "Paris"
+#define OWM_COUNTRY    "FR"
+#define OWM_UNITS      "metric"
+#define OWM_LANG       "fr"
+
+// --- Anthropic API ---
+#define ANTHROPIC_API_KEY "sk-ant-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+
+// --- Serveur Web ---
+#define WEB_SERVER_PORT 80
+
+// --- Capteur DHT22 ---
+#define DHT_PIN        4
+#define DHT_TYPE       DHT22
+
+// --- Écran OLED (I2C) ---
+#define OLED_I2C_ADDR  0x3C
+#define OLED_WIDTH     128
+#define OLED_HEIGHT    64
+#define OLED_ROTATION  0
+
+// --- Timing ---
+#define UPDATE_INTERVAL_MS  60000UL   // 60 secondes
+
+// --- Debug ---
+#define LOG_LEVEL      3

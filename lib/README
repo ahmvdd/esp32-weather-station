@@ -1,0 +1,7 @@
+Ce dossier est réservé aux bibliothèques locales spécifiques au projet.
+
+Les bibliothèques tierces (DHT, SSD1306, ArduinoJson…) sont déclarées
+dans platformio.ini → lib_deps et gérées automatiquement par PlatformIO.
+
+Documentation PlatformIO Library Manager :
+https://docs.platformio.org/en/latest/librarymanager/
